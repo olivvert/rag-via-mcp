@@ -3,3 +3,13 @@ Projet ayant pour but de référencer des données personnelles (PDF) en local e
 
 MCP Setting mcp.json
 
+>{
+>  "mcpServers": {
+>    "ChromaDB_Query": {
+>      "command": "/Users/moi/venv-chromadb/bin/python3.14",
+>      "args": [
+>        "/Users/moi/Script-via-LMStudio.py"
+>      ]
+>    }
+>  }
+>}
