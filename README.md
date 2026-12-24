@@ -1,5 +1,5 @@
 # rag-via-mcp
-The two scripts aim to create a PDF file database using ChromaDB and retrieve data from this database through LMStudio via an MCP server.
+Projet ayant pour but de référencer des données personnelles (PDF) en local enregistrées dans une base chromadb, à appeler avec un serveur MCP (fastmcp) avec LMStudio faisant tourner un LLM en local.
 
 MCP Setting mcp.json
 
